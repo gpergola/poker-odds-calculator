@@ -1,0 +1,6 @@
+build/ 
+poker_calc
+poker_tests
+*.o 
+*.exe 
+.DS\_Store
